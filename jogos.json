@@ -1,0 +1,11 @@
+[
+  {
+    "id": "crash_ps",
+    "nome": "Crash Bandicoot",
+    "console": "PS1",
+    "capa": "",
+    "download": "",
+    "arquivo": "crash.zip",
+    "emulador": "psx"
+  }
+]
